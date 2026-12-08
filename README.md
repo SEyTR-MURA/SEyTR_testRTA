@@ -66,7 +66,7 @@ En `ejemplos/`. Los datos de los dos primeros son inventados para el problema.
 | `caso1_u5s3.m` | Tres tareas, (C, T = D) = (2, 10), (4, 15) y (10, 40) ms, y un mutex que usan la tarea 1 y la 3, con una sección crítica de 2 ms en la 3 | B = 2, 2 y 0 ms; R = 4, 8 y 24 ms. La tarea 2 no usa el mutex y sufre bloqueo indirecto. Si la sección crítica de la tarea 3 pasa de 7 ms, la primera que deja de cumplir es la tarea 2 |
 | `pinza.m` | Las cuatro tareas del control de la pinza en el núcleo 1 | Hay que rellenar las medidas de la placa, que están a `NaN` |
 
-Los resultados esperados están calculados a mano con la ecuación y coinciden y se han comprobado con la herramienta en Matlab R2025b. La cota de la herramienta se ha comparado además con un cálculo independiente en Python de las mismas ecuaciones para la pinza, en 200 combinaciones de parámetros, sin diferencias.
+Los resultados esperados están calculados a mano con la ecuación y coinciden con lo que da la herramienta en Matlab R2025b y en GNU Octave 8.4. La cota de la herramienta se ha comparado además con un cálculo independiente en Python de las mismas ecuaciones para la pinza, en 200 combinaciones de parámetros, sin diferencias.
 
 ## Fuentes
 
